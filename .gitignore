@@ -1,0 +1,37 @@
+# Ignore all virtual environments
+venv*/
+env*/
+.venv/
+
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+
+# Ignore large binaries
+*.dll
+*.lib
+
+# Ignore Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore log files and temp data
+*.log
+*.tmp
+
+/RAW/
+
+/venv_chronos/
+/venv_units/
+
+
+Results/all_model_predictions_merged.csv
+
+SavedPickleModels/RF_window5.pkl
+SavedPickleModels/RF_window21.pkl
+SavedPickleModels/RF_window252.pkl
+SavedPickleModels/RF_window512.pkl
+
+main_data.csv
+estimation_data.csv
+oos_data.csv
+Results/*predictions*.csv
